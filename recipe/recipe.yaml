@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "1.1.11.20261218"
+  version: "1.1.11.20261226"
 
 package:
   name: types-html5lib
@@ -10,7 +10,7 @@ package:
 
 source:
   - url: https://pypi.org/packages/source/t/types-html5lib/types_html5lib-${{ version }}.tar.gz
-    sha256: c03427809c9a93e0214c0f9e14702f417b5033be5c66090691253b815bf8849b
+    sha256: 9c223eb93c868e4e8ae6b912b4e9380c40de406d19181ef238c73f1d8a0d513c
 
 build:
   number: 0
